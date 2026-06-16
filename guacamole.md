@@ -1,4 +1,7 @@
 #guacamole
-## ingredients 
-## instructions
+## ingredients
+*avocado
+*lemon
+*salt
+##instructions
 
